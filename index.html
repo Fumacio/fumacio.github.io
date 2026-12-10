@@ -23,10 +23,10 @@
     <a class="mark" href="#inicio">Pablo Ignacio Flores</a>
     <nav aria-label="Secciones">
       <ol>
-        <li><a href="#perfil">Perfil</a></li>
+        <li><a href="#stack">Tecnologías</a></li>
         <li><a href="#tucumaps">TucuMaps</a></li>
         <li><a href="#parcial"><span class="nav-full">Programación IV</span><span class="nav-short" aria-hidden="true">Prog. IV</span></a></li>
-        <li><a href="#stack">Tecnologías</a></li>
+        <li><a href="#perfil">Perfil</a></li>
         <li><a href="#servicios">Servicios</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ol>
@@ -71,19 +71,19 @@
       </div>
     </section>
 
-    <section class="plate block" id="perfil" aria-labelledby="t-perfil">
-      <h2 id="t-perfil" class="h2"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 16c4-6 8-6 10 0s6 6 10 0"/></svg>Backend primero</h2>
-      <div class="two">
-        <div class="prose">
-          <p>Empecé por el lado que no se ve: diseñar la base de datos, escribir la API, validar todo lo que entra y dejarla andando en un servidor de verdad. Del frontend me ocupo lo necesario para que el sistema se pueda usar.</p>
-          <p>En TucuMaps fui Product Owner y me encargué del backend, la base y el despliegue. En la facultad trabajo en grupo con entregas fechadas, documentación y defensa oral, y eso se nota en cómo dejo cada proyecto: con README, pruebas y pasos para levantarlo.</p>
-        </div>
-        <dl class="facts">
-          <div><dt>Formación</dt><dd><strong>Tecnicatura Universitaria en Programación</strong>Universidad Tecnológica Nacional · terminando: solo falta entregar el proyecto final</dd></div>
-          <div><dt>Experiencia</dt><dd><strong>Atención al cliente</strong>Compunor Gaming</dd></div>
-          <div><dt>Lo que me dejó</dt><dd>Entender qué necesita la otra persona antes de ofrecer una solución, y explicar lo técnico sin vueltas.</dd></div>
-        </dl>
-      </div>
+    <section class="plate block block--terrain" id="stack" aria-labelledby="t-stack">
+      <img class="frag frag--l" src="curvas.svg" alt="">
+      <h2 id="t-stack" class="h2"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16"/><path d="M4 12h16M12 4v16"/></svg>Tecnologías</h2>
+      <dl class="legend-list">
+        <div><dt>JavaScript</dt><dd>Lenguaje principal, en el servidor y en el navegador<span>TucuMaps</span></dd></div>
+        <div><dt>Node.js · Express</dt><dd>APIs REST con capas, validación con Zod y autenticación con JWT<span>TucuMaps</span></dd></div>
+        <div><dt>SQL</dt><dd>Modelo de datos, migraciones y consultas parametrizadas en PostgreSQL y SQLite<span>TucuMaps · Programación IV</span></dd></div>
+        <div><dt>Next.js · TypeScript</dt><dd>App Router, Route Handlers y Drizzle ORM<span>Programación IV</span></dd></div>
+        <div><dt>React</dt><dd>Interfaces, formularios y mapas con Leaflet<span>TucuMaps · Programación IV</span></dd></div>
+        <div><dt>C#</dt><dd>Programación orientada a objetos<span>Facultad</span></dd></div>
+        <div><dt>Pruebas</dt><dd>Jest, Supertest y Vitest<span>TucuMaps</span></dd></div>
+        <div><dt>Despliegue</dt><dd>Vercel, Render, Neon, Turso y GitHub Actions<span>TucuMaps · Programación IV</span></dd></div>
+      </dl>
     </section>
 
     <section class="plate block block--terrain" id="tucumaps" aria-labelledby="t-tm">
@@ -269,21 +269,6 @@
       </div>
     </section>
 
-    <section class="plate block block--terrain" id="stack" aria-labelledby="t-stack">
-      <img class="frag frag--l" src="curvas.svg" alt="">
-      <h2 id="t-stack" class="h2"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16"/><path d="M4 12h16M12 4v16"/></svg>Tecnologías</h2>
-      <dl class="legend-list">
-        <div><dt>JavaScript</dt><dd>Lenguaje principal, en el servidor y en el navegador<span>TucuMaps</span></dd></div>
-        <div><dt>Node.js · Express</dt><dd>APIs REST con capas, validación con Zod y autenticación con JWT<span>TucuMaps</span></dd></div>
-        <div><dt>SQL</dt><dd>Modelo de datos, migraciones y consultas parametrizadas en PostgreSQL y SQLite<span>TucuMaps · Programación IV</span></dd></div>
-        <div><dt>Next.js · TypeScript</dt><dd>App Router, Route Handlers y Drizzle ORM<span>Programación IV</span></dd></div>
-        <div><dt>React</dt><dd>Interfaces, formularios y mapas con Leaflet<span>TucuMaps · Programación IV</span></dd></div>
-        <div><dt>C#</dt><dd>Programación orientada a objetos<span>Facultad</span></dd></div>
-        <div><dt>Pruebas</dt><dd>Jest, Supertest y Vitest<span>TucuMaps</span></dd></div>
-        <div><dt>Despliegue</dt><dd>Vercel, Render, Neon, Turso y GitHub Actions<span>TucuMaps · Programación IV</span></dd></div>
-      </dl>
-    </section>
-
     <section class="plate block" id="proceso" aria-labelledby="t-proceso">
       <h2 id="t-proceso" class="h2"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20c3-8 6-12 9-12s5 3 9-4"/><circle cx="3" cy="20" r="1.6" class="fill"/><circle cx="21" cy="4" r="1.6" class="fill"/></svg>Cómo trabajo</h2>
       <p class="sub">Lo mismo en la facultad y en un proyecto propio: cada etapa deja algo que otra persona puede revisar. El parcial tiene diez documentos, de los requisitos a la defensa, y TucuMaps tiene integración continua y copias diarias de la base.</p>
@@ -294,6 +279,21 @@
         <li><span class="route-n">04</span><strong>Publicado y automatizado</strong><p>GitHub Actions corre las pruebas en cada cambio. Despliego en Vercel y Render, con la base en Neon o Turso.</p></li>
         <li><span class="route-n">05</span><strong>Documentado y defendido</strong><p>README con los pasos para levantarlo, bitácora de decisiones y defensa oral frente a la cátedra.</p></li>
       </ol>
+    </section>
+
+    <section class="plate block" id="perfil" aria-labelledby="t-perfil">
+      <h2 id="t-perfil" class="h2"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 16c4-6 8-6 10 0s6 6 10 0"/></svg>Backend primero</h2>
+      <div class="two">
+        <div class="prose">
+          <p>Empecé por el lado que no se ve: diseñar la base de datos, escribir la API, validar todo lo que entra y dejarla andando en un servidor de verdad. Del frontend me ocupo lo necesario para que el sistema se pueda usar.</p>
+          <p>En TucuMaps fui Product Owner y me encargué del backend, la base y el despliegue. En la facultad trabajo en grupo con entregas fechadas, documentación y defensa oral, y eso se nota en cómo dejo cada proyecto: con README, pruebas y pasos para levantarlo.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>Formación</dt><dd><strong>Tecnicatura Universitaria en Programación</strong>Universidad Tecnológica Nacional · terminando: solo falta entregar el proyecto final</dd></div>
+          <div><dt>Experiencia</dt><dd><strong>Atención al cliente</strong>Compunor Gaming</dd></div>
+          <div><dt>Lo que me dejó</dt><dd>Entender qué necesita la otra persona antes de ofrecer una solución, y explicar lo técnico sin vueltas.</dd></div>
+        </dl>
+      </div>
     </section>
 
     <section class="plate block block--terrain" id="servicios" aria-labelledby="t-servicios">
