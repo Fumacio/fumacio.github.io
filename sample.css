@@ -1,0 +1,72 @@
+/* the sample itself wears TucuMaps' own identity */
+.tm {
+  --tm-green: #009C51; --tm-lima: #B8F34A; --tm-white: #F7F8F2; --tm-ink: #24342B;
+  --tm-celeste: #00B0FF; --tm-red: #D94747; --tm-bordo: #A12323;
+  position: relative;
+  display: grid; grid-template-rows: auto 1fr;
+  height: clamp(26rem, 52vw, 34rem);
+  border: 1px solid var(--line);
+  background: var(--tm-white); color: var(--tm-ink);
+  overflow: hidden;
+  font-family: var(--body);
+}
+.tm-bar { display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding: .55rem .75rem; background: #00813F; color: #fff; z-index: 2; }
+.tm-logo { display: flex; align-items: center; gap: .35rem; font: 700 1.2rem/1 var(--display); letter-spacing: .06em; }
+.tm-logo svg { width: 1.2rem; height: 1.2rem; fill: none; stroke: #fff; stroke-width: 2; }
+.tm-tools { display: flex; gap: .4rem; }
+.tm-btn {
+  font: 700 .8125rem/1 var(--body); padding: .5rem .7rem; border-radius: 999px; border: 1px solid rgba(255,255,255,.7);
+  white-space: nowrap;
+  background: #fff; color: #00703A; cursor: pointer; transition: background-color .2s, color .2s;
+}
+.tm-btn:hover { background: #E3F5EA; }
+.tm-btn--sec { background: #C13A3A; border-color: #C13A3A; color: #fff; }
+.tm-btn--sec:hover { background: #A83030; }
+.tm-btn--sec[aria-pressed="true"] { background: #fff; color: var(--tm-red); border-color: #fff; }
+.tm-btn:focus-visible { outline: 2px solid var(--tm-lima); outline-offset: 2px; }
+.tm-map { position: relative; z-index: 1; background: #e8eadf; }
+.tm-loading { position: absolute; inset: 0; display: grid; place-items: center; color: var(--tm-ink); font-size: .9375rem; }
+.tm-sheet {
+  position: absolute; left: .6rem; right: .6rem; bottom: 1.5rem; z-index: 500;
+  background: var(--tm-white); color: var(--tm-ink);
+  border-radius: 14px; padding: .8rem .95rem;
+  box-shadow: 0 6px 24px rgba(20, 40, 30, .22);
+  transition: transform .45s var(--ease), opacity .3s;
+}
+.tm-hint { font-size: .875rem; color: #4d5d53; }
+.tm-sheet h4 { margin: 0; font: 700 1.25rem/1.1 var(--display); letter-spacing: .01em; }
+.tm-sheet .tm-meta { display: flex; gap: .4rem; align-items: center; margin: .3rem 0 .35rem; font-size: .75rem; color: #4d5d53; }
+.tm-chip { padding: .15rem .5rem; border-radius: 999px; background: #e3f5ea; color: #0b6b3a; font-weight: 700; font-size: .6875rem; letter-spacing: .03em; text-transform: uppercase; }
+.tm-chip--alert { background: #fbe4e4; color: var(--tm-bordo); }
+.tm-sheet p.tm-desc { font-size: .9rem; line-height: 1.45; }
+.tm-sheet .tm-x { position: absolute; top: .45rem; right: .45rem; width: 2rem; height: 2rem; border: 0; border-radius: 50%; background: transparent; cursor: pointer; color: #4d5d53; }
+.tm-sheet .tm-x svg { width: 1rem; height: 1rem; stroke: currentColor; stroke-width: 2; fill: none; }
+.tm-sheet .tm-x:hover { background: #eceee6; }
+.tm-sheet.is-new { animation: sheet-in .45s var(--ease); }
+@keyframes sheet-in { from { transform: translateY(18px); opacity: 0; } to { transform: none; opacity: 1; } }
+
+/* Leaflet markers in TucuMaps style */
+.pin { width: 22px; height: 22px; border-radius: 50%; background: #fff; border: 4px solid var(--tm-celeste, #00B0FF); box-shadow: 0 2px 6px rgba(0,0,0,.3); transition: transform .2s var(--ease); }
+.pin.is-on { transform: scale(1.3); border-color: #009C51; }
+.pin-alert { width: 24px; height: 24px; border-radius: 50%; background: #A12323; border: 2px solid #fff; box-shadow: 0 2px 6px rgba(0,0,0,.35); display: grid; place-items: center; }
+.pin-alert svg { width: 13px; height: 13px; stroke: #fff; stroke-width: 2.4; fill: none; }
+.pin-alert--crimen { background: #5C1414; }
+.leaflet-container { font-family: var(--body); background: #e8eadf; }
+.leaflet-control-attribution { font-size: 10px; }
+.leaflet-control-zoom a { color: #24342B; }
+
+
+.tm-stamp {
+  position: absolute; z-index: 600; left: 50%; top: 3.6rem; transform: translateX(-50%);
+  padding: .3rem .65rem; border-radius: 999px;
+  background: rgba(15, 42, 30, .88); color: #fff;
+  font: 700 .75rem/1 var(--body); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap;
+  pointer-events: none;
+}
+@media (max-width: 600px) {
+  .tm { height: 30rem; }
+  .tm-logo { font-size: 1rem; }
+  .tm-btn { padding: .45rem .55rem; font-size: .75rem; }
+  .tm-bar { padding: .5rem .55rem; gap: .4rem; }
+  .tm-logo svg { display: none; }
+}

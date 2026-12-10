@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>CV · Pablo Ignacio Flores</title><style>
+@page { size: A4; margin: 16mm 16mm 14mm; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 10pt/1.45 "Segoe UI", Arial, sans-serif; color: #15231b; }
+header { display: flex; justify-content: space-between; align-items: flex-end; gap: 12mm; padding-bottom: 5mm; border-bottom: 2px solid #1f6b45; }
+h1 { margin: 0; font: 700 24pt/1.05 "Segoe UI", Arial, sans-serif; letter-spacing: -.01em; color: #0c2418; }
+.role { margin: 1.5mm 0 0; font-size: 11.5pt; color: #1f6b45; font-weight: 600; }
+.contact { margin: 0; padding: 0; list-style: none; text-align: right; font-size: 9pt; line-height: 1.6; }
+.contact a { color: #15231b; text-decoration: none; }
+h2 { margin: 6mm 0 2mm; font-size: 9pt; letter-spacing: .14em; text-transform: uppercase; color: #1f6b45; }
+p { margin: 0 0 2mm; }
+.item { margin-bottom: 3.5mm; break-inside: avoid; }
+.item-head { display: flex; justify-content: space-between; gap: 6mm; }
+.item-head strong { font-size: 10.5pt; }
+.item-head span { color: #5a6b61; font-size: 9pt; white-space: nowrap; }
+.item .meta { color: #5a6b61; font-size: 9pt; margin-bottom: 1mm; }
+ul { margin: 1mm 0 0; padding-left: 4.5mm; }
+li { margin-bottom: .8mm; }
+.skills { display: grid; grid-template-columns: 34mm 1fr; gap: 1.2mm 4mm; font-size: 9.5pt; }
+.skills dt { font-weight: 600; color: #0c2418; }
+.skills dd { margin: 0; }
+a { color: #1f6b45; }
+</style></head><body>
+<header><div><h1>Pablo Ignacio Flores</h1><p class="role">Backend developer · Node.js and SQL</p></div>
+<ul class="contact"><li><a href="mailto:floresignacio283@gmail.com">floresignacio283@gmail.com</a></li><li><a href="https://github.com/Fumacio">github.com/Fumacio</a></li><li><a href="https://www.linkedin.com/in/ignacio-flores-b82a6b309/">linkedin.com/in/ignacio-flores-b82a6b309</a></li><li>Tucumán, Argentina · remote or on-site</li></ul></header>
+<h2>Profile</h2><p>I am finishing a university degree in Programming (Tecnicatura Universitaria en Programación, UTN): coursework is complete and only the final project remains to be delivered. I build backends with Node.js and SQL and take projects all the way to production, with tests, documentation and deployment. Looking for my first junior or trainee developer role, and open to freelance work.</p>
+<h2>Projects</h2><div class="item"><div class="item-head"><strong>TucuMaps</strong><span>Final degree project · live</span></div><p>Web map of the province of Tucumán: historic places, an events calendar and neighbourhood safety reports moderated by an administrator.</p><ul><li>Backend, database and deployment; Product Owner of the team. Frontend and design: Lourdes Andrada.</li><li>REST API in Node.js and Express on PostgreSQL (Neon), with Zod validation and JWT sessions in httpOnly cookies.</li><li>Tests with Jest and Supertest, CI with GitHub Actions, daily database backup. Deployed on Vercel and Render.</li></ul><p class="meta">tucu-maps2.vercel.app · github.com/Fumacio/TucuMaps2</p></div><div class="item"><div class="item-head"><strong>Point-of-sale and inventory system</strong><span>Programming IV exam project · team of 3</span></div><p>Invoicing, stock control and customer credit accounts for a hardware store, with admin and seller roles and a dashboard with charts.</p><ul><li>Next.js 16 (App Router), TypeScript and Drizzle ORM on SQLite / Turso.</li><li>31 REST endpoints sharing the same Zod schemas as the forms; business rules in services and transactions.</li><li>50 API tests and staged documentation, from requirements to the final defense.</li></ul><p class="meta">parcial-2-prog-tup-c3.vercel.app · github.com/Fumacio/Parcial-2-Prog-TUP-C3</p></div>
+<h2>Experience</h2><div class="item"><div class="item-head"><strong>Customer service</strong><span>Compunor Gaming</span></div><p>Daily work with customers: understanding what they need before offering a solution, and explaining technical things plainly.</p></div>
+<h2>Education</h2><div class="item"><div class="item-head"><strong>University degree in Programming (Tecnicatura Universitaria en Programación)</strong></div><p class="meta">Universidad Tecnológica Nacional (UTN), Argentina</p><p>Coursework complete; only the final project (TucuMaps) remains to be delivered.</p></div>
+<h2>Skills</h2><dl class="skills"><dt>Languages</dt><dd>JavaScript, TypeScript, SQL, C#</dd><dt>Backend</dt><dd>Node.js, Express, Next.js (Route Handlers), Zod, JWT, bcrypt</dd><dt>Data</dt><dd>PostgreSQL, SQLite / Turso, Drizzle ORM, migrations</dd><dt>Frontend</dt><dd>React, Vite, Tailwind, Leaflet, Chart.js</dd><dt>Quality and deploy</dt><dd>Jest, Supertest, Vitest, GitHub Actions, Vercel, Render, Neon</dd></dl>
+</body></html>
