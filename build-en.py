@@ -36,7 +36,7 @@ R = [
   'On TucuMaps I was the Product Owner and owned the backend, the database and the deployment. At university I work in teams with deadlines, documentation and oral defenses, and it shows in how I leave every project: with a README, tests and steps to run it.'),
  ('<dt>Formación</dt><dd><strong>Tecnicatura Universitaria en Programación</strong>Universidad Tecnológica Nacional · terminando: solo falta entregar el proyecto final</dd>',
   '<dt>Education</dt><dd><strong>University degree in Programming</strong>Universidad Tecnológica Nacional (UTN) · finishing: only the final project is left</dd>'),
- ('<dt>Experiencia</dt><dd><strong>Atención al cliente</strong>Compunor Gaming</dd>', '<dt>Experience</dt><dd><strong>Customer service</strong>Compunor Gaming</dd>'),
+ ('<dt>Experiencia</dt><dd><strong>Atención al cliente</strong>Compunor Tucumán</dd>', '<dt>Experience</dt><dd><strong>Customer service</strong>Compunor Tucumán</dd>'),
  ('<dt>Lo que me dejó</dt><dd>Entender qué necesita la otra persona antes de ofrecer una solución, y explicar lo técnico sin vueltas.</dd>',
   '<dt>What it taught me</dt><dd>Understand what the other person needs before offering a solution, and explain technical things plainly.</dd>'),
  ('Mapa web de la provincia de Tucumán: lugares históricos, agenda de eventos y reportes de seguridad de los vecinos. Es mi proyecto final de la carrera (Trabajo Final Integrador): ya está publicado y en uso, y es lo único que me falta entregar para recibirme.',
